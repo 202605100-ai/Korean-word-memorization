@@ -77,17 +77,6 @@
 6. 정답이면 점수가 올라갑니다.
 7. 10문제를 모두 풀면 최종 점수가 표시됩니다.
 
-## 📷 6. 프로그램 실행 화면 (Program Screenshots)
-
-아래에 실제 프로그램 실행 화면과 테스트 결과를 추가할 예정입니다.
-
-**[ Screenshot 1 – Welcome Screen ]**
-
-**[ Screenshot 2 – Word Quiz ]**
-
-**[ Screenshot 3 – Correct / Incorrect Answer ]**
-
-**[ Screenshot 4 – Final Score ]**
 
 ## 🎯 7. 프로젝트 목표 및 기대 효과 (Goals & Benefits)
 
@@ -108,7 +97,7 @@
 - 🏆 최고 점수 기록 기능
 - 🌈 더욱 편리하고 보기 좋은 사용자 인터페이스
 
-## 👨‍💻 9. 개발자 정보 (Developer)
+## 👨‍💻 9.  (Developer)
 
 **가몰리디노프 오타벡**
 
@@ -118,10 +107,8 @@
 
 ---
 
-### 💙 THANK YOU FOR VISITING MY PROJECT!
-
 **작은 단어 하나부터 시작하는 한국어 학습!**
 
 한국어를 배우는 모든 사람들에게 도움이 되는 프로그램을 만드는 것이 저의 목표입니다.
 
-감사합니다! 😊
+감사합니다! 
